@@ -1,0 +1,430 @@
+*{
+  
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+body {
+ font-family:'nunito' !important;
+  background-color:white;
+}
+
+
+.banner {
+  border: none;           /* removes all borders */
+  border-top: none;       /* specifically removes top border */
+}
+.banner-text {
+  font-size: 8rem;       /* Much bigger text */
+  letter-spacing: 0.2em; /* Adds space between letters */
+  word-spacing: 1em;     /* Adds space between words */
+  line-height: 1.5;      /* More breathing room between lines */
+  text-align: center;    /* Centers the sentence */
+  font-weight: bold;     /* Makes it stand out */
+}
+
+
+/* Navbar */
+.navbar nav{
+  color: antiquewhite;
+  display: flex;
+  font-size: 30px;
+  justify-content: space-between;
+  align-items: left;
+  background:#471c51;
+  padding: 15px 40px;
+  
+}
+.navbar nav a{
+color: white;
+text-decoration: none;
+}
+
+.logo {
+  font-size: 35px;
+  font-weight: bold;
+}
+.profile {
+  font-size: 35px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items:center;
+  justify-content: right;
+  padding: 60px;
+  gap: 0px;
+  background-image: url("/Assets/images/bannerImg.png"); /* Replace with your image path */
+  background-size: cover; /* Makes the image cover the whole page */
+  background-repeat: no-repeat; /* Prevents tiling */
+  background-position: center; /* Centers the image */
+  height: 80vh;
+}
+
+.hero-image img {
+  width: 1600px;
+  border-radius: 0;
+}
+ 
+img {
+  position: relative;
+  animation: run 3s linear infinite;
+}
+
+.image img{
+  min-width: 100px;
+ border-radius: 0 ;
+}
+
+img {
+  position: relative;
+  animation: run 3s linear infinite;
+}
+
+.hero-content {
+  max-width: 400px;
+}
+
+.hero-content h1 {
+  color: #471c51;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  color: #471c51;
+  margin-bottom: 20px;
+}
+
+.hero-content button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #471c51;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hero-content button:hover {
+  background:#471c51;
+} 
+
+.p{
+  font-size: medium;
+  justify-content: space-around;
+
+}
+.orange-box {
+  background-color: orangered;
+  font-family:'nunito' !important;
+  justify-content: center;
+  font-size: 35px ;
+  padding: 20px;
+  display: flex;   /* puts sentences side by side */
+  gap: 50px;       /* controls the space between sentences */
+}
+
+.orange-box p {
+  margin-bottom: 20px; /* adds gap between sentences */
+}
+.orange-btn {
+  background-color: orangered;   /* Button background */
+  color: white;               /* Text color */
+  border: none;               /* Remove default border */
+  padding: 12px 20px;         /* Space inside button */
+  font-size: 16px;            /* Text size */
+  border-radius: 25px;         /* Rounded corners */
+  cursor: pointer;            /* Pointer on hover */
+  transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+.orange-btn:hover {
+  background-color: rgb(230, 91, 17); /* Darker shade on hover */
+}
+.cat {
+  display: flex;
+  align-items:center;
+  justify-content: left;
+  padding: 60px;
+  gap: 0px;
+  background-image: url("/Assets/images/img16.png"); /* Replace with your image path */
+  background-size: cover; /* Makes the image cover the whole page */
+  background-repeat: no-repeat; /* Prevents tiling */
+  background-position: center; /* Centers the image */
+  height: 80vh;
+}
+
+.cat-image img {
+  width: 1600px;
+  border-radius: 0;
+}
+ 
+img {
+  position: relative;
+  animation: run 3s linear infinite;
+}
+
+.image img{
+  min-width: 100px;
+ border-radius: 0 ;
+}
+
+img {
+  position: relative;
+  animation: run 3s linear infinite;
+}
+
+.cat-content {
+  max-width: 400px;
+}
+
+.cat-content h1 {
+  color: white;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.cat-content p {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.cat-content button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  background:white;
+  color: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cat-content button:hover {
+  background:none;
+} 
+.spaced-image {
+  display: block;       /* ensures each image is on its own line */
+  margin: 0 auto 20px;  /* centers image and adds 20px gap below */
+  width: 200px; 
+  row-gap: initial;        /* optional: control image size */
+}
+.pets-image {
+  display: block;       /* ensures each image is on its own line */
+  margin: 0 auto 20px;  /* centers image and adds 20px gap below */
+  width: 200px; 
+  row-gap:initial;        /* optional: control image size */
+}
+.icon-image {
+  display: block;       /* ensures each image is on its own line */
+  margin: 0 auto 20px;  /* centers image and adds 20px gap below */
+  width: 200px; 
+  row-gap:initial;        /* optional: control image size */
+}
+.banner {
+  border: none;           /* removes all borders */
+  border-top: none;       /* specifically removes top border */
+}
+.banner-text {
+  font-size: 2rem;       /* Much bigger text */
+  letter-spacing: 0.2em; /* Adds space between letters */
+  word-spacing: 0.5em;     /* Adds space between words */
+  line-height: 0.5;      /* More breathing room between lines */
+  text-align: left;    /* Centers the sentence */
+  font-weight: bold;     /* Makes it stand out */
+}
+
+
+/* navbar */
+
+.testimony {
+  display: flex;              /* side-by-side layout */
+  align-items: center;        /* vertically align image and box */
+  margin-bottom: 40px;
+  gap: 20px;                  /* space between image and box */
+}
+.testimony.reverse {
+  justify-content: flex-end; /* pushes content to the right */
+}
+
+.side-image {
+  width: 300px;               /* adjust size */
+  border-radius: 6px;
+}
+
+.blue-box {
+  background-color: lightblue;
+  width: 400px;               /* smaller box */
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.blue-box h1 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.blue-box h3 {
+  font-size: 16px;
+  font-family: nunito sans;
+  font-weight: normal;
+  text-align: left;
+  margin: 0;
+}
+
+
+
+.banner {
+  border: none;           /* removes all borders */
+  border-top: none;       /* specifically removes top border */
+}
+.banner-text {
+  font-size: 8rem;       /* Much bigger text */
+  letter-spacing: 0.2em; /* Adds space between letters */
+  word-spacing: 1em;     /* Adds space between words */
+  line-height: 2.5;      /* More breathing room between lines */
+  text-align: center;    /* Centers the sentence */
+  font-weight: bold;     /* Makes it stand out */
+}
+
+.about-us nav{
+  display: flex;
+  font-size: 30px;
+  justify-content: space-between;
+  align-items: left;
+  background:#471c51;
+  color: white;
+  padding: 30px 40px
+  
+}
+.icon-image {
+  display: block;       /* ensures each image is on its own line */
+  margin: 0 auto 20px;  /* centers image and adds 20px gap below */
+  width: 200px; 
+  row-gap:initial;        /* optional: control image size */
+}
+/* Tablet screens (≤ 1024px) */
+@media screen and (max-width: 1024px) {
+  .navbar nav {
+    font-size: 22px;
+    padding: 10px 20px;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .hero, .cat {
+    flex-direction: column;
+    height: auto;
+    padding: 30px;
+    text-align: center;
+  }
+
+  .hero-image img,
+  .cat-image img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+  }
+
+  .banner-text {
+    font-size: 3rem;
+    line-height: 1.4;
+  }
+}
+
+/* Mobile screens (≤ 768px) */
+@media screen and (max-width: 768px) {
+  .navbar nav {
+    flex-direction: column;
+    align-items: center;
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .logo, .profile {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .hero, .cat {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+    height: auto;
+  }
+
+  .hero-content h1,
+  .cat-content h1 {
+    font-size: 22px;
+  }
+
+  .hero-content p,
+  .cat-content p {
+    font-size: 14px;
+  }
+
+  .orange-box {
+    flex-direction: column;
+    gap: 20px;
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .testimony {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .side-image {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .blue-box {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .banner-text {
+    font-size: 2rem;
+    line-height: 1.2;
+  }
+
+  .spaced-image,
+  .pets-image,
+  .icon-image {
+    width: 100%;
+    max-width: 120px;
+  }
+}
+
+/* Extra small screens (≤ 340px) */
+@media screen and (max-width: 340px) {
+  .navbar nav {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .hero-content h1,
+  .cat-content h1 {
+    font-size: 18px;
+  }
+
+  .hero-content p,
+  .cat-content p {
+    font-size: 12px;
+  }
+
+  .banner-text {
+    font-size: 1.2rem;
+    word-spacing: 0.1em;
+    letter-spacing: 0.1em;
+  }
+
+  button, .orange-btn {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+}
